@@ -1,0 +1,2 @@
+# .gitkeep file untuk menjaga folder models/saved di git
+# Model files (*.pth, *.pkl) akan di-ignore

@@ -1,0 +1,30 @@
+# Web Framework
+fastapi==0.135.1
+uvicorn[standard]==0.41.0
+pydantic==2.12.5
+pydantic-settings==2.13.1
+
+# HTTP Client
+httpx==0.28.1
+aiohttp==3.13.3
+
+# Data Processing
+numpy==1.26.4
+pandas==3.0.1
+scipy==1.17.1
+
+# Machine Learning
+torch==2.2.2
+torchvision==0.17.2
+transformers==5.3.0
+xgboost==1.7.6
+lightgbm==4.6.0
+scikit-learn==1.8.0
+
+# Technical Indicators
+pandas-ta-openbb==0.4.23
+
+# Utilities
+python-dotenv==1.2.2
+joblib==1.5.3
+tqdm==4.67.3

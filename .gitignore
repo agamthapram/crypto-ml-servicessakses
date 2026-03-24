@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+dist/
+build/
+*.egg-info/
+
+# Virtual Environment
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Model files (besar)
+*.pth
+*.pkl
+*.pt
+*.h5
+*.joblib
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Logs
+*.log
+logs/
+
+# Cache
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# Railway
+.railway/
+
+# Vercel
+.vercel/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+app/models/saved/*.pth
+app/models/saved/*.pkl
+app/models/saved/*.pt
+
+# Keep only metadata
+!app/models/saved/.gitkeep
+!app/models/saved/ensemble_metadata.json
+
+# Data files
+data/
+*.parquet
+*.csv
+
+# Temporary files
+*.tmp
+*.bak
